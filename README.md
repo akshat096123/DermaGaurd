@@ -1,7 +1,6 @@
 # DermaGuard
 
 > A multi-agent clinical screening platform for skin lesions that evaluates photos through 6 specialized agents and a 4-page triage workflow.
-
 ---
 
 ## What is DermaGuard?
